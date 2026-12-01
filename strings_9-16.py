@@ -1,0 +1,7 @@
+# #count vowels in a string.......................(10)
+# check if two strings are anagrams...............(11)
+# remove duplicate character from a string.........(12)
+# count the number of words in a string.............(13)
+# convert a string to list of characters............(14)
+# capitilize the first letter of every word.........(15)
+# compress a string(aabbbbccc to a2b4c3)............(16)
